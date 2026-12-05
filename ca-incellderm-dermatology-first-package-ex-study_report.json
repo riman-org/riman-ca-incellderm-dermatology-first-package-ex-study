@@ -865,5 +865,9 @@
       ],
       "conclusion": "L'INCELLDERM Dermatology First Package EX démontre une efficacité de formulation supérieure pour les soins post-procédure au Canada, évidente par des scores élevés en soulagement apaisant (3.83) et confiance en ingrédients (4.07). Cependant, l'entrée sur le marché fait face à des vents contraires significatifs dus à une faible notoriété de marque (96.5% citation de barrière) et des déficits de confiance réglementaire (moyenne 3.12). Le NPS négatif (-13.0) souligne le besoin urgent de validation clinique localisée et de partenariats avec des dermatologues pour convertir les utilisateurs passifs en promoteurs. Le succès sur le marché canadien dépend de combler le fossé entre l'innovation scientifique et la confiance du consommateur grâce à une éducation transparente sur l'INCI et une pénétration stratégique des canaux B2B."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
